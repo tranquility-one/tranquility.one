@@ -2,7 +2,7 @@
 baseURL = "https://tranquility.one"
 copyright = "2019"
 keywords = "Tranquility, Minecraft"
-languageCode = 'en-us'
+locale = 'en-us'
 theme = 'hmvt'
 title = 'Tranquility'
 
